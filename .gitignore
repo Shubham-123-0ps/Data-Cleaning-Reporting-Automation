@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Keep sample data & generated reports out of version control if desired.
+# Comment these out if you want to commit demo outputs for recruiters to see.
+# data/processed/*.csv
+# reports/*.xlsx
+# reports/*.pdf
